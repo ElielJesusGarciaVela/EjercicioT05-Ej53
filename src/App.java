@@ -14,14 +14,14 @@ public class App {
                 System.out.println("Ha ocurrido un error inesperado");
             }
         }
-        int contado = 0;
+        int contador = 0;
         int aux = altura;
-        while (contado != altura){
+        while (contador != altura){
             for (int i = 0; i < aux; i++){
                 System.out.print("*");
             }
             System.out.println("");
-            contado++;
+            contador++;
             aux--;
         }
     }
